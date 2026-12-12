@@ -1,0 +1,177 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+body {
+  font-family: Arial, sans-serif;
+  background: #fff0f5;
+  text-align: center;
+  padding: 20px;
+  color: #5b3150;
+}
+
+h1 {
+  color: #d63384;
+}
+
+h2 {
+  color: #8e44ad;
+}
+
+button {
+  background: #e75480;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  margin: 8px;
+}
+/* Beautiful Little Learners Design */
+
+body {
+  background: linear-gradient(135deg, #fff0f5, #fce4ec, #f3e5f5);
+  padding: 20px;
+}
+
+h1 {
+  font-size: 32px;
+  text-shadow: 2px 2px 4px #f8bbd0;
+}
+
+h2 {
+  background: white;
+  padding: 12px;
+  border-radius: 15px;
+  margin-top: 25px;
+  box-shadow: 0 3px 8px #e8b8d0;
+}
+
+button {
+  background: linear-gradient(45deg, #ec407a, #ab47bc);
+  color: white;
+  border-radius: 20px;
+  padding: 13px 22px;
+  margin: 8px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px #d8a4c0;
+}
+  button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 5px 12px #c77da5;
+}
+
+button {
+  transition: 0.3s;
+  font-weight: bold;
+}
+  section {
+  background: white;
+  padding: 18px;
+  margin: 20px auto;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px #e8b8d0;
+  max-width: 700px;
+}
+  div {
+  background: white;
+  padding: 15px;
+  margin: 15px auto;
+  border-radius: 18px;
+  box-shadow: 0 4px 10px #e8b8d0;
+}
+  @media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 10px 15px;
+    margin: 5px;
+  }
+p {
+  font-size: 19px;
+  line-height: 1.6;
+  color: #6b3b5b;
+  margin: 15px;
+  }
+    h1, h2 {
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+h2 {
+  border-bottom: 3px solid #f48fb1;
+  padding-bottom: 12px;
+}
+    .animal-pictures {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 15px;
+}
+
+.animal-pictures img {
+  width: 130px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 3px solid #f48fb1;
+  box-shadow: 0 4px 8px #e8b8d0;
+}
+
+/* Days of the Week - two column layout */
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  justify-items: center;
+  padding: 15px;
+}
+
+.days-grid > div {
+  width: 100%;
+  max-width: 180px;
+  min-height: 130px;
+  padding: 15px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.days-grid h3 {
+  font-size: 18px;
+}
+
+.days-grid p {
+  font-size: 16px;
+}
+
+
+}.quiz-box {
+  width: 100%;
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.quiz-box h3 {
+  font-size: 20px;
+  text-align: center;
+}
+
+.quiz-box button {
+  margin: 8px;
+  padding: 12px 20px;
+}
